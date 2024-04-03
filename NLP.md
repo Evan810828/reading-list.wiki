@@ -10,6 +10,7 @@
 
 ## Hallucinations
 
++ [**Insights into Classifying and Mitigating LLMs' Hallucinations**](https://arxiv.org/abs/2311.08117)
 + [AILS-NTUA at SemEval-2024 Task 6: Efficient model tuning for hallucination detection and analysis](https://arxiv.org/abs/2404.01210)
 + [Exploring and Evaluating Hallucinations in LLM-Powered Code Generation](https://arxiv.org/abs/2404.00971)
 + [Is Factuality Decoding a Free Lunch for LLMs? Evaluation on Knowledge Editing Benchmark](https://arxiv.org/abs/2404.00216)

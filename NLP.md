@@ -7,3 +7,10 @@
 + [Deja vu: Contrastive Historical Modeling with Prefix-tuning for Temporal Knowledge Graph Reasoning](https://arxiv.org/abs/2404.00051)
 + [KST-GCN: A Knowledge-Driven Spatial-Temporal Graph Convolutional Network for Traffic Forecasting](https://arxiv.org/abs/2011.14992)
 + [Empowering Spatial Knowledge Graph for Mobile Traffic Prediction](https://dl.acm.org/doi/10.1145/3589132.3625569)
+
+## Hallucinations
+
++ [AILS-NTUA at SemEval-2024 Task 6: Efficient model tuning for hallucination detection and analysis](https://arxiv.org/abs/2404.01210)
++ [Exploring and Evaluating Hallucinations in LLM-Powered Code Generation](https://arxiv.org/abs/2404.00971)
++ [Is Factuality Decoding a Free Lunch for LLMs? Evaluation on Knowledge Editing Benchmark](https://arxiv.org/abs/2404.00216)
++ [Enhancing the General Agent Capabilities of Low-Parameter LLMs through Tuning and Multi-Branch Reasoning](https://arxiv.org/abs/2403.19962)

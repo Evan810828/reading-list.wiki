@@ -21,7 +21,7 @@
 
 ## Efficiency
 
-+ [Self-attention Does Not Need O^(n2) Memory](https://arxiv.org/abs/2112.05682)
++ [Self-attention Does Not Need _O(n2)_ Memory](https://arxiv.org/abs/2112.05682)
 + [Winner-Take-All Column Row Sampling for Memory Efficient Adaptation of Language Model](https://openreview.net/forum?id=SquMNyrk1O&noteId=4PlMMl78l7)
 
 ## Agent

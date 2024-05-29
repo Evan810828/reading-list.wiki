@@ -19,6 +19,10 @@
 + [Enhancing the General Agent Capabilities of Low-Parameter LLMs through Tuning and Multi-Branch Reasoning](https://arxiv.org/abs/2403.19962)
 + [TruthX: Alleviating Hallucinations by Editing Large Language Models in Truthful Space](https://arxiv.org/abs/2402.17811)
 
+## Efficiency
+
++ [Winner-Take-All Column Row Sampling for Memory Efficient Adaptation of Language Model](https://openreview.net/forum?id=SquMNyrk1O&noteId=4PlMMl78l7)
+
 ## Agent
 
 + [LLM Multi-Agent Systems: Challenges and Open Problems](https://arxiv.org/abs/2402.03578)

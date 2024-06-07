@@ -26,6 +26,10 @@
 + [**Generating Long Sequences with Sparse Transformers**](https://arxiv.org/abs/1904.10509)
 + [Winner-Take-All Column Row Sampling for Memory Efficient Adaptation of Language Model](https://openreview.net/forum?id=SquMNyrk1O&noteId=4PlMMl78l7)
 
+## Explanability
+
++ [Scaling and evaluating sparse autoencoders](https://arxiv.org/abs/2406.04093)
+
 ## Agent
 
 + [LLM Multi-Agent Systems: Challenges and Open Problems](https://arxiv.org/abs/2402.03578)

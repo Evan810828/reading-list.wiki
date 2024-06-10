@@ -24,7 +24,7 @@
 + [**Self-attention Does Not Need _O(n2)_ Memory**](https://arxiv.org/abs/2112.05682)
 + [**FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness**](https://arxiv.org/abs/2205.14135)
 + [**Generating Long Sequences with Sparse Transformers**](https://arxiv.org/abs/1904.10509)
-+ [**Scaling Laws for Neural Language Models**](!https://arxiv.org/abs/2001.08361)
++ [**Scaling Laws for Neural Language Models**](https://arxiv.org/abs/2001.08361)
 + [Winner-Take-All Column Row Sampling for Memory Efficient Adaptation of Language Model](https://openreview.net/forum?id=SquMNyrk1O&noteId=4PlMMl78l7)
 
 ## Explanability
